@@ -1,0 +1,14 @@
+[package]
+name = "brainfuck"
+version = "1.7.0"
+edition = "2024"
+description = "Brainfuck 编译器与解释器"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
